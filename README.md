@@ -1,1 +1,0 @@
-# emacs-for-writer
